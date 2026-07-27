@@ -638,11 +638,11 @@
 
                     let servicesStr = selectedServices.length > 0 ? selectedServices.join(', ') : 'Asesoría General';
 
-                    let message = `¡Hola *GROUP CEA*! 🎓 Quisiera solicitar evaluación gratuita para mi Tesis:\n\n` +
-                                  `📜 *Nivel:* ${levelVal}\n` +
-                                  `📚 *Carrera:* ${careerVal}\n` +
-                                  `🏫 *Universidad:* ${uniVal}\n` +
-                                  `🛠️ *Requiero ayuda en:* ${servicesStr}\n\n` +
+                    let message = `¡Hola*GROUP CEA!  Quisiera solicitar evaluación gratuita para mi Tesis:\n\n` +
+                                  ` *Nivel:* ${levelVal}\n` +
+                                  ` *Carrera:* ${careerVal}\n` +
+                                  ` *Universidad:* ${uniVal}\n` +
+                                  ` *Requiero ayuda en:* ${servicesStr}\n\n` +
                                   `¿Podrían asignarme un asesor para revisar mi caso por favor?`;
 
                     window.open(`https://wa.me/51924611628?text=${encodeURIComponent(message)}`, '_blank');
